@@ -8,8 +8,8 @@ A dark-themed dashboard with live prices, a 30-day forecast with a confidence ra
 
 | What | Link |
 |---|---|
-| Live app (Streamlit Community Cloud) | YOUR-STREAMLIT-LINK |
-| Source code | YOUR-GITHUB-REPO-LINK |
+| Live app (Streamlit Community Cloud) | https://trend-dashboard-hvnnfhrj7al3cuv8qq8kk5.streamlit.app/ |
+| Source code |https://github.com/shravanimit24/trend-dashboard.git |
 
 ## Features
 
@@ -90,9 +90,5 @@ On Mac or Linux, use `source venv/bin/activate` instead of the activate line. Th
 
 ## Author
 
-**Shravani Bhatnagar**: BCA (Science) student at MIT World Peace University, Pune
+**Shravani Bhatnagar**:
 
-
-## Login
-
-Accounts are stored in MongoDB (database `trend_dashboard`). A local server on port 27017 is used by default. For MongoDB Atlas, create `.streamlit/secrets.toml` containing `MONGO_URI = "your connection string"`. Never commit that file.
