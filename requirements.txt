@@ -1,0 +1,12 @@
+streamlit>=1.50
+yfinance
+pandas>=2.1
+statsmodels
+scipy
+plotly
+feedparser
+vaderSentiment
+
+pymongo
+bcrypt
+tzdata
